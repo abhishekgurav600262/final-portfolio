@@ -127,6 +127,12 @@ h1, h2, h3 {
     text-align: center;
 }
 
+.main-projects{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
 .projects h2 {
     font-size: 32px;
     color: #2456C4;
