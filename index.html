@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek Gurav — Portfolio</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo"><span>A</span>bhishek Gurav</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="container hero-inner">
+      <img src="pic/WhatsApp Image 2026-12-12 at 12.05.02 PM.jpeg" alt="Photo of Abhishek Gurav" class="hero-photo">
+      <h1>Hi, I'm Abhishek Gurav</h1>
+      <p class="hero-subtitle">A Information Technology student learning to build for the web.</p>
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate and dedicated Information
+                Technology student currently pursuing my
+                Third Year of B.Sc. IT.
+
+                I have a strong interest in web development,
+                programming and learning new technologies.
+
+                I enjoy creating websites, solving problems
+                and improving my technical skills through
+                practical projects.
+
+                My goal is to build a successful career in
+                the IT industry and continuously grow as a
+                professional.
+      </p>
+
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Basic Python</li>
+      </ul>
+    </div>
+  </section>
+
+ 
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Project</h2>
+      <div class="project-grid">
+
+        <div class="project-card">
+          <img src="pic/Screenshot 2026-12-12 134442.png" alt="Screenshot of Project">
+          <h3>Portfolio</h3>
+          <p>A short description of what this project does and what you learned building it.</p>
+          <a href="https://abhishekgurav600262.github.io/abhishek1/" class="project-link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>Have a question or just want to say hi? Fill out the form below.</p>
+
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required="">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required="">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Your message..." required=""></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER SECTION ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Abhishek Gurav. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
